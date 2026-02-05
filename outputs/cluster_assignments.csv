@@ -1,0 +1,2396 @@
+Food,cluster,usda_group
+cream cheese,2,dairy
+neufchatel cheese,2,dairy
+requeijao cremoso light catupiry,2,other
+ricotta cheese,2,dairy
+cream cheese low fat,2,dairy
+cream cheese fat free,2,dairy
+gruyere cheese,2,dairy
+cheddar cheese,2,dairy
+parmesan cheese,2,dairy
+romano cheese,2,dairy
+parmesan cheese grated,2,dairy
+port salut cheese,0,dairy
+swiss cheese,2,dairy
+goat cheese hard,2,dairy
+gouda cheese,2,dairy
+pepper jack cheese lucerne,2,red_orange_vegetables
+caraway cheese,2,dairy
+gjetost cheese,0,dairy
+tilsit cheese,2,dairy
+goat cheese,2,dairy
+brick cheese,2,dairy
+asadero cheese,0,dairy
+camembert cheese,2,dairy
+provolone cheese reduced fat,0,dairy
+roquefort cheese,2,dairy
+queso blanco cheese,0,dairy
+queso seco cheese,2,dairy
+goat cheese soft,2,dairy
+mozzarella cheese,2,dairy
+chihuahua cheese,0,dairy
+limburger cheese,2,dairy
+muenster cheese,0,dairy
+queso fresco cheese,0,dairy
+brie cheese,2,dairy
+pimento cheese,0,dairy
+mexican cheese,0,dairy
+feta cheese,2,dairy
+mozzarella cheese fat free,0,dairy
+provolone cheese,0,dairy
+anejo cheese,0,dairy
+honey,2,other
+apple butter,2,fruits
+fruit jam,2,other
+chocolate hazelnut spread,2,other
+peanut butter,2,legumes
+peanut spread,2,legumes
+chicken spread,2,meat_poultry_seafood
+cheese spread,2,dairy
+tahini,2,other
+orange marmalade,2,fruits
+american cheese spread,2,dairy
+apricot jam,2,other
+chunky peanut butter,2,legumes
+ham and cheese spread,2,dairy
+chicken and rice casserole homade,2,grains
+picnic loaf,2,other
+corn tamale,2,starchy_vegetables
+baked potato with cheese sauce bacon,2,starchy_vegetables
+chinese egg roll,2,other
+butter croissant,2,dairy
+enchilada with cheese beef,2,dairy
+corned beef hash with potatoes,2,starchy_vegetables
+biscuit with egg cheese bacon,2,dairy
+bagel with ham egg cheese,2,dairy
+quesadilla with chicken,2,meat_poultry_seafood
+corn rice,2,starchy_vegetables
+kung pao chicken,0,meat_poultry_seafood
+beef empanada,2,meat_poultry_seafood
+frijoles with cheese,2,dairy
+burrito with beef,2,meat_poultry_seafood
+crispy chicken sandwich,2,meat_poultry_seafood
+enchilada with cheese,2,dairy
+pork egg roll,2,meat_poultry_seafood
+corn on the cob with butter,2,starchy_vegetables
+pancakes with butter syrup,2,dairy
+burrito with beans,2,legumes
+scrambled eggs,2,other
+baked potato with sour cream,2,starchy_vegetables
+turkey and gravy,2,meat_poultry_seafood
+chicken egg roll,2,meat_poultry_seafood
+vegetable egg roll,2,other
+ham cheese roll,2,dairy
+biscuit with ham,2,other
+lemon chicken,0,meat_poultry_seafood
+hummus,2,other
+croissant with egg cheese,2,dairy
+enchirito with cheese beef beans,2,legumes
+sweet sour pork,2,meat_poultry_seafood
+crab cake,2,other
+egg dinner roll,2,other
+english muffin with egg cheese sausage,2,dairy
+buttermilk pancakes,2,dairy
+omelet,2,other
+taco with chicken cheese lettuce,2,leafy_greens
+spinach souffle,2,leafy_greens
+english muffin with cheese sausage,2,dairy
+potato gratin,2,starchy_vegetables
+biscuit with egg,2,other
+french fries deep fried,2,other
+sweet sour chicken,2,meat_poultry_seafood
+burrito with beans beef,2,legumes
+nachos with cinnamon sugar,2,other
+arroz con grandules,2,other
+chili con carne,2,other
+arroz con abichuelas,2,other
+biscuit with sausage,2,other
+vegetarian stew,0,other
+chicken sandwich with cheese,2,dairy
+biscuit with egg steak,2,other
+taco salad,2,other
+succotash,2,other
+nachos with cheese jalapeno peppers,0,red_orange_vegetables
+biscuit with egg ham,2,other
+ladyfingers,2,other
+mozzarella steak fried,2,other
+tamale navajo,2,other
+blueberry pancakes,2,fruits
+chimichanga with beef cheese,2,dairy
+egg cheese sandwich,2,dairy
+biscuit with egg bacon,2,other
+pupusas con queso,2,other
+apple croissant,2,fruits
+refried red beans,2,legumes
+tostada with guacamole,2,other
+chicken sandwich,2,meat_poultry_seafood
+fried rice,2,grains
+pupusas del cerdo,2,other
+turkey pot pie,2,meat_poultry_seafood
+cheese croissant,2,dairy
+chimichanga with beef,2,meat_poultry_seafood
+french toast with butter,2,dairy
+ham egg cheese sandwich,2,dairy
+english muffin with butter,2,dairy
+savoury noodle one pan dinner tandaco,2,other
+ham cheese sandwich,2,dairy
+sweet gefilte fish,2,meat_poultry_seafood
+poached egg,2,other
+tostada with beef cheese,2,dairy
+tostada with beans cheese,2,legumes
+pork tamale,2,meat_poultry_seafood
+nachos with cheese,2,dairy
+pulled pork in barbecue sauce,2,meat_poultry_seafood
+baked potato with cheese sauce,2,starchy_vegetables
+baked beans,2,legumes
+arroz con frijoles,2,other
+taco with beef cheese lettuce,2,leafy_greens
+burrito with beans cheese beef,2,legumes
+egg mix,2,other
+falafel,2,other
+taco salad with chili con carne,2,other
+wonton wrappers,2,other
+hushpuppies,2,other
+chicken pot pie,2,meat_poultry_seafood
+general tsos chicken,0,meat_poultry_seafood
+burrito with beans cheese,2,legumes
+vegetarian fillets,2,other
+biscuit with egg sausage,2,other
+chicken chow mein,2,meat_poultry_seafood
+fruit burrito,2,other
+arroz con leche,2,other
+caramel custard flan,2,other
+gelatin dessert,2,other
+chocolate milk dessert,2,dairy
+chocolate mousse,2,other
+dulce de leche,2,other
+apple crisp,2,fruits
+spinach spaghetti cooked,2,leafy_greens
+corn pasta cooked,2,starchy_vegetables
+spaghetti with meat sauce,2,other
+pasta with meatballs in tomato sauce,2,red_orange_vegetables
+cheese tortellini,2,dairy
+pasta with sliced franks in tomato sauce,2,red_orange_vegetables
+lasagna,2,other
+macaroni cheese,2,dairy
+vegetable lasagna,2,other
+spinach egg noodles cooked,2,leafy_greens
+cheese lasagna,2,dairy
+pasta with tomato sauce,2,red_orange_vegetables
+spinach pasta cooked,2,leafy_greens
+vegetable chicken soup,2,meat_poultry_seafood
+bean ham soup,2,legumes
+cream of chicken soup,2,meat_poultry_seafood
+tomato soup canned,2,red_orange_vegetables
+egg drop soup,2,other
+scotch broth,2,other
+cream of onion soup,2,other
+chicken broth dry,2,meat_poultry_seafood
+vegetable soup with beef broth,2,meat_poultry_seafood
+chili with beans canned,2,legumes
+beef noodle soup,2,meat_poultry_seafood
+consomme dry,2,other
+chicken mushroom soup,2,meat_poultry_seafood
+beef vegetable soup,2,meat_poultry_seafood
+black bean soup,2,legumes
+split pea soup with ham bacon,2,legumes
+cream of mushroom soup,2,other
+green pea soup,2,legumes
+chicken broth soup,2,meat_poultry_seafood
+chicken mushroom chowder soup,2,meat_poultry_seafood
+chicken dumplings soup,2,meat_poultry_seafood
+chicken vegetable soup,2,meat_poultry_seafood
+turkey vegetable soup,2,meat_poultry_seafood
+wonton soup,2,other
+beef stock,2,meat_poultry_seafood
+mushroom barley soup,2,grains
+gazpacho soup,2,other
+beef mushroom soup,2,meat_poultry_seafood
+chicken rice soup,2,grains
+pepperpot soup,2,red_orange_vegetables
+vegetable soup,2,other
+chili beef soup,2,meat_poultry_seafood
+chicken soup,2,meat_poultry_seafood
+bean with frankfurters soup,2,legumes
+pea soup,2,legumes
+turkey soup,2,meat_poultry_seafood
+stockpot soup,2,other
+hot sour soup,2,other
+cheese soup,2,dairy
+cream of potato soup,2,starchy_vegetables
+bean with bacon soup,2,legumes
+fish stock,2,meat_poultry_seafood
+split pea soup with ham,2,legumes
+beef broth soup,2,meat_poultry_seafood
+lentil soup with ham,2,legumes
+tomato soup,2,red_orange_vegetables
+fish broth,2,meat_poultry_seafood
+chili without beans canned,2,legumes
+minestrone soup,2,other
+clam chowder soup,2,other
+tomato vegetable soup,2,red_orange_vegetables
+cream of rice coup,2,grains
+cream of celery soup,2,other
+chicken gravy,2,meat_poultry_seafood
+tomato rice soup,2,red_orange_vegetables
+vegetable beef soup,2,meat_poultry_seafood
+tomato beef noodle soup,2,red_orange_vegetables
+oyster stew soup,2,other
+ramen noodle soup dry,2,other
+chicken noodle soup,2,meat_poultry_seafood
+chicken bouillon dry,2,meat_poultry_seafood
+cream of asparagus soup,2,other
+turkey noodle soup,2,meat_poultry_seafood
+cream of shrimp soup,2,other
+bean with pork soup,2,legumes
+chicken broth,2,meat_poultry_seafood
+beef broth powder,2,meat_poultry_seafood
+split pea soup,2,legumes
+escarole soup,2,other
+chicken stock,2,meat_poultry_seafood
+tomato bisque soup,2,red_orange_vegetables
+shark fin soup,2,other
+onion soup,2,other
+chicken gumbo soup,2,meat_poultry_seafood
+crab soup,2,other
+tripe soup,2,other
+little india little lunch,2,other
+original chicken sandwich chick fil a,2,meat_poultry_seafood
+sausage mcmuffin mcdonalds,2,other
+sausage mcgriddles mcdonalds,2,other
+crispy chicken drumstick kentucky fried chicken,2,meat_poultry_seafood
+chicken crispy drumsticks kentucky fried chicken,2,meat_poultry_seafood
+biscuit kentucky fried chicken,2,meat_poultry_seafood
+english muffin mcdonalds,0,other
+french fries mcdonalds,2,other
+hotdog,2,other
+french fries burger king,2,other
+original taco with beef cheese lettuce taco bell,2,leafy_greens
+hotdog with chili,2,other
+chicken crispy wings kentucky fried chicken,2,meat_poultry_seafood
+egg white delight mcdonalds,2,other
+french toast sticks burger king,2,other
+mcchicken mcdonalds,2,meat_poultry_seafood
+nachos supreme taco bell,2,other
+crispy chicken wing kentucky fried chicken,2,meat_poultry_seafood
+chicken strips burger king,2,meat_poultry_seafood
+crispy chicken breast kentucky fried chicken,2,meat_poultry_seafood
+sausage biscuit mcdonalds,2,other
+sausage burrito mcdonalds,2,other
+onion rings fried,2,other
+onion rings burger king,2,other
+turkey patty fried,2,meat_poultry_seafood
+hotcakes with syrup mcdonalds,2,other
+crispy chicken thigh kentucky fried chicken,2,meat_poultry_seafood
+corn dog,2,starchy_vegetables
+chicken box mcdonalds,2,meat_poultry_seafood
+potato wedges kentucky fried chicken,2,starchy_vegetables
+scrambled eggs mcdonalds,2,other
+egg mcmuffin mcdonalds,2,other
+nachos taco bell,2,other
+biscuit large mcdonalds,2,other
+crispy chicken strips kentucky fried chicken,2,meat_poultry_seafood
+hotcakes mcdonalds,2,other
+chicken crispy breast kentucky fried chicken,2,meat_poultry_seafood
+hotcakes sausage mcdonalds,2,other
+chicken mcnuggets mcdonalds,2,meat_poultry_seafood
+chips chipotle,2,other
+biscuit mcdonalds,2,other
+rice bowl with chicken,2,grains
+spaghetti with meatballs,2,other
+meat ravioli canned,2,other
+cheese ravioli canned,2,dairy
+premium crispy chicken ranch blt sandwich mcdonalds,2,meat_poultry_seafood
+steak sandwich,2,other
+cheeseburger burger king,2,dairy
+cheeseburger mcdonalds,2,dairy
+double cheeseburger,2,dairy
+double hamburger,0,other
+premium grilled chicken classic sandwich mcdonalds,2,meat_poultry_seafood
+big n tasty with cheese mcdonalds,2,dairy
+premium grilled chicken club sandwich mcdonalds,2,meat_poultry_seafood
+quarter pounder mcdonalds,2,other
+premium crispy chicken classic sandwich mcdonalds,2,meat_poultry_seafood
+veggie burger,2,other
+quarter pounder with cheese mcdonalds,2,dairy
+beef sandwich steak raw,2,meat_poultry_seafood
+cheeseburger,2,dairy
+premium grilled chicken ranch blt sandwich mcdonalds,2,meat_poultry_seafood
+double whopper with cheese burger king,0,dairy
+big mac mcdonalds,2,other
+sandwich with cold cuts,0,other
+filet o fish mcdonalds,2,meat_poultry_seafood
+hand breaded chicken tenders carls jr,2,grains
+grilled chicken sandwich wendys,2,meat_poultry_seafood
+sandwich with roast beef,2,meat_poultry_seafood
+hamburger burger king,2,other
+big n tasty mcdonalds,2,other
+roast beef sandwich,2,meat_poultry_seafood
+roast beef sandwich with cheese,2,dairy
+hamburger,2,other
+premium fish sandwich burger king,2,meat_poultry_seafood
+whopper burger king,0,other
+sandwich with tuna salad,2,other
+original chicken sandwich burger king,2,meat_poultry_seafood
+double whopper burger king,0,other
+premium crispy chicken club sandwich mcdonalds,2,meat_poultry_seafood
+hamburger mcdonalds,2,other
+pepperoni pizza dominos,2,red_orange_vegetables
+sausage pizza,2,other
+pepperoni pizza,2,red_orange_vegetables
+pepperoni pizza pizza hut,2,red_orange_vegetables
+cheese pizza pizza hut,2,dairy
+cheese pizza,2,dairy
+cheese pizza dominos,2,dairy
+meat vegetable pizza,2,other
+sucker raw,2,other
+northern pike raw,2,other
+haddock cooked,2,other
+burbot cooked,2,other
+pollock cooked,0,other
+rainbow smelt raw,2,other
+whitefish cooked,2,meat_poultry_seafood
+walleye pike raw,2,other
+carp cooked,2,other
+wolffish cooked,2,meat_poultry_seafood
+snapper cooked,2,other
+roe cooked,2,other
+anchovy raw,2,other
+herring raw,2,other
+cod raw,2,other
+tilapia raw,2,other
+whiting cooked,2,other
+skipjack tuna cooked,0,other
+salmon cooked,0,meat_poultry_seafood
+chum salmon cooked,0,meat_poultry_seafood
+american shad cooked,2,other
+shark cooked,2,other
+trout cooked,2,other
+swordfish raw,2,meat_poultry_seafood
+rainbow trout cooked,2,other
+fish sandwich with cheese,2,dairy
+jellyfish dried,2,meat_poultry_seafood
+mullet raw,2,other
+halibut cooked,0,other
+lingcod raw,2,other
+orange roughy cooked,2,fruits
+cisco raw,2,other
+florida pompano cooked,2,other
+snapper raw,2,other
+fish sandwich,2,meat_poultry_seafood
+haddock raw,2,other
+ocean perch raw,2,other
+cuttlefish cooked,2,meat_poultry_seafood
+cod cooked,2,other
+seatrout raw,2,other
+flounder raw,2,other
+spot cooked,2,other
+walleye pike cooked,2,other
+perch raw,2,other
+pumpkin seed sunfish raw,2,red_orange_vegetables
+salt mackerel,2,other
+mackerel cooked,2,other
+tilapia cooked,2,other
+drum raw,2,other
+atlantic croaker fried,2,other
+pumpkin seed sunfish cooked,2,red_orange_vegetables
+wolffish raw,2,meat_poultry_seafood
+bluefin tuna cooked,2,other
+scup cooked,2,other
+herring cooked,2,other
+bluefish raw,2,meat_poultry_seafood
+sheepshead cooked,2,other
+bass cooked,2,other
+pout cooked,2,other
+chinook salmon raw,0,meat_poultry_seafood
+rockfish raw,2,meat_poultry_seafood
+tilefish raw,2,meat_poultry_seafood
+scup raw,2,other
+sablefish cooked,0,meat_poultry_seafood
+tuna salad,2,other
+coho salmon cooked,2,meat_poultry_seafood
+roe raw,2,other
+sea bass raw,2,other
+pink salmon cooked,0,meat_poultry_seafood
+sockeye salmon cooked,0,meat_poultry_seafood
+whitefish raw,2,meat_poultry_seafood
+greenland halibut cooked,0,other
+northern pike cooked,2,other
+salmon raw,0,meat_poultry_seafood
+turbot cooked,2,other
+surimi,2,other
+chinook salmon cooked,0,meat_poultry_seafood
+mullet cooked,2,other
+chum salmon raw,2,meat_poultry_seafood
+butterfish raw,2,dairy
+sea bass cooked,2,other
+greenland halibut raw,0,other
+halibut raw,0,other
+sturgeon cooked,2,other
+fish fillet fried,2,meat_poultry_seafood
+rainbow trout raw,2,other
+pout raw,2,other
+rainbow smelt cooked,2,other
+monkfish raw,2,meat_poultry_seafood
+trout raw,2,other
+shark raw,2,other
+burbot raw,2,other
+dolphinfish cooked,2,meat_poultry_seafood
+crayfish cooked,2,meat_poultry_seafood
+dolphinfish raw,2,meat_poultry_seafood
+perch cooked,2,other
+cusk raw,2,other
+bluefin tuna raw,2,other
+milkfish cooked,2,dairy
+carp raw,2,other
+sturgeon raw,2,other
+orange roughy raw,2,fruits
+catfish fried,2,meat_poultry_seafood
+cuttlefish raw,2,meat_poultry_seafood
+bass raw,2,other
+flounder cooked,2,other
+milkfish raw,2,dairy
+eel raw,0,other
+catfish raw,2,meat_poultry_seafood
+fish sticks,2,meat_poultry_seafood
+coho salmon raw,2,meat_poultry_seafood
+monkfish cooked,2,meat_poultry_seafood
+yellowtail cooked,2,other
+yellowfin tuna cooked,2,other
+ling cooked,2,other
+eel cooked,2,other
+sablefish raw,0,meat_poultry_seafood
+salmon nuggets,2,meat_poultry_seafood
+yellowtail raw,2,other
+butterfish cooked,2,dairy
+caviar,2,other
+pollock raw,0,other
+catfish cooked,2,meat_poultry_seafood
+whiting raw,2,other
+pink salmon raw,2,meat_poultry_seafood
+yellowfin tuna raw,2,other
+mackerel raw,2,other
+turbot raw,2,other
+cusk cooked,2,other
+atlantic croaker raw,2,other
+sucker cooked,2,other
+spot raw,2,other
+drum cooked,2,other
+crayfish raw,2,meat_poultry_seafood
+tilefish cooked,2,meat_poultry_seafood
+bluefish cooked,2,meat_poultry_seafood
+grouper cooked,2,other
+sheepshead raw,2,other
+herring kippered,2,other
+grouper raw,2,other
+ocean perch cooked,2,other
+ling raw,2,other
+lingcod cooked,2,other
+florida pompano raw,2,other
+rockfish cooked,2,meat_poultry_seafood
+seatrout cooked,2,other
+sockeye salmon raw,0,meat_poultry_seafood
+swordfish cooked,2,meat_poultry_seafood
+american shad raw,2,other
+sardine canned in oil,0,other
+anchovy canned in oil,2,other
+salmon canned,0,meat_poultry_seafood
+sardines in tomato sauce canned,2,red_orange_vegetables
+sockeye salmon canned,0,meat_poultry_seafood
+tuna canned,2,other
+pink salmon canned,0,meat_poultry_seafood
+cod canned,2,other
+eastern oyster canned,0,other
+chum salmon canned,0,meat_poultry_seafood
+tuna canned in oil,2,other
+wild pink salmon oceans,2,meat_poultry_seafood
+shrimp canned,2,other
+alaska king crab raw,2,other
+scallops fried,2,other
+shrimp cooked,2,other
+clams fried,2,other
+alaska king crab cooked,2,other
+scallops cooked,2,other
+squid fried,2,other
+oyster raw,2,other
+abalone,2,other
+queen crab raw,2,other
+whelk cooked,2,other
+oyster cooked,2,other
+eastern oyster cooked,2,other
+blue mussels cooked,2,other
+octopus raw,2,other
+spiny lobster cooked,2,other
+blue mussels raw,2,other
+queen crab cooked,2,other
+dungeness crab cooked,2,other
+dungeness crab raw,2,other
+shrimp fried,2,other
+shrimp raw,2,other
+blue crab cooked,2,other
+shrimp imitation,2,other
+conch baked,0,other
+squid raw,2,other
+scallop raw,2,other
+lobster raw,2,other
+scallop imitation,2,other
+blue crab raw,2,other
+whelk raw,2,other
+spiny lobster raw,2,other
+clams canned,2,other
+lobster cooked,2,other
+eastern oyster fried,2,other
+clams raw,2,other
+octopus cooked,2,other
+eastern oyster raw,2,other
+oyster fried,2,other
+sturgeon smoked,2,other
+chinook salmon smoked,2,meat_poultry_seafood
+cisco smoked,2,other
+haddock smoked,2,other
+whitefish smoked,2,meat_poultry_seafood
+red salmon sockeye filets smoked,2,meat_poultry_seafood
+eggnog,2,other
+beer light,2,other
+beer budweiser,2,other
+weizenbier erdinger,2,other
+beer light budweiser,2,other
+beer,2,other
+root beer,2,other
+whiskey sour mix,2,other
+whiskey sour,2,other
+tequila sunrise,2,other
+daiquiri,2,other
+pina colada,2,other
+whiskey,2,other
+rum,2,other
+vodka smirnoff,2,other
+coffee liqueur,2,other
+gin,2,other
+dessert wine sweet,2,other
+chenin blanc white wine,2,other
+gamay red wine,2,other
+late harvest white wine,2,other
+gewurztraminer white wine,2,other
+burgundy red wine,2,other
+zinfandel red wine,2,other
+muller thurgau white wine,2,other
+mouvedre red wine,2,other
+table wine,2,other
+wine light,2,other
+white wine,2,other
+petite sirah red wine,2,other
+non alcoholic wine,2,other
+pinot noir red wine,2,other
+pinot gris grigio white wine,2,other
+riesling white wine,2,other
+barbera red wine,2,other
+lemberger red wine,2,other
+merlot red wine,2,other
+sangiovese red wine,2,other
+sauvignon blanc white wine,2,other
+syrah red wine,2,other
+carignane red wine,2,other
+pinot blanc white wine,2,other
+semillon white wine,2,other
+dessert wine dry,2,other
+red wine,2,other
+cabernet sauvignon red wine,2,other
+muscat white wine,2,other
+cooking wine,2,other
+chardonnay white wine,2,other
+claret red wine,2,other
+rice sake,2,grains
+fume blanc white wine,2,other
+cabarnet franc red wine,2,other
+chocolate frosting,2,other
+white sugar,2,other
+egg substitute,2,other
+agave syrup,2,other
+splenda sweetener,2,other
+vanilla extract,2,other
+egg yolk dried,2,other
+granulated sugar,2,other
+baking chocolate,2,other
+bakers yeast,2,other
+fondant,2,other
+brown sugar,2,other
+white frosting dry,2,other
+maple sugar,2,other
+fructose sweetener,2,other
+saccharin sweetener,2,other
+egg white raw,2,other
+turbinado sugar,2,other
+vanilla frosting,0,other
+aspartame sweetener,2,other
+egg raw,2,other
+pineapple topping,0,fruits
+egg white dried,2,other
+egg yolk raw,2,other
+baking soda,2,other
+egg dried,2,other
+strawberry topping,2,fruits
+bakers yeast dry,2,other
+almond paste,0,nuts_seeds
+cream of tartar,2,other
+popover dry mix,2,other
+egg substitute powder,2,other
+gelatin powder,2,other
+tapioca pearls,2,legumes
+baking powder,2,other
+egg boiled,2,other
+millet flour,2,other
+triticale flour,0,other
+corn flour white,2,starchy_vegetables
+rice flour brown,0,grains
+sorghum flour,2,other
+cornmeal whole grain,2,starchy_vegetables
+cornmeal white,2,starchy_vegetables
+barley flour,2,grains
+safflower seed meal,2,nuts_seeds
+sesame flour,0,other
+whole grain wheat flour,2,grains
+corn flour yellow,2,starchy_vegetables
+corn flour whole grain,2,starchy_vegetables
+cottonseed flour low fat,2,nuts_seeds
+sunflower seed flour,2,nuts_seeds
+sesame meal,2,other
+acorn flour,2,starchy_vegetables
+rice flour white,2,grains
+sesame flour low fat,2,other
+potato flour,2,starchy_vegetables
+cornmeal yellow,2,starchy_vegetables
+rye flour,2,other
+arrowroot flour,2,other
+chickpea flour,2,legumes
+wheat flour,2,grains
+cornstarch,2,starchy_vegetables
+carob flour,2,other
+buckwheat flour,0,grains
+pecan pie,2,other
+apple pie,2,fruits
+vanilla wafer pie crust,0,other
+chocolate pie crust,0,other
+apple strudel,2,fruits
+chocolate snack cake,2,other
+fruit fried pie,2,other
+pumpkin pie,2,red_orange_vegetables
+corn cake,2,starchy_vegetables
+sponge snack cake,2,other
+danish pastry with nuts,2,other
+chocolate cream pie,2,other
+angel food cake,2,other
+lemon meringue pie,2,other
+danish pastry with cinnamon,2,other
+cinnamon coffeecake,2,other
+cheesecake,2,dairy
+fruitcake,2,other
+egg custard,2,other
+mince pie,2,other
+yellow cake with chocolate frosting,0,other
+danish pastry with fruit,2,other
+white cake with coconut frosting,2,other
+danish pastry with cheese,2,dairy
+graham cracker pie crust,0,other
+blueberry pie,2,fruits
+yellow cake with vanilla frosting,2,other
+pie crust,2,other
+chocolate cake with chocolate frosting,0,other
+cheese coffeecake,2,dairy
+vanilla cream pie,2,other
+pineapple cake,2,fruits
+peach pie,2,legumes
+fruit coffeecake,2,other
+pound cake,2,other
+pound cake bread,2,grains
+white cake,2,other
+coffeecake with chocolate frosting,2,other
+popcorn cake,2,starchy_vegetables
+banana cream pie,0,fruits
+baked apple pie mcdonalds,2,fruits
+sponge cake,2,other
+yellow cake,2,other
+shortcake,2,other
+cherry pie,2,other
+dutch apple pie,2,fruits
+chocolate cake,2,other
+marshmallow,2,other
+sugar apple,2,fruits
+toffee,2,other
+vanilla fudge with nuts,2,other
+peanuts chocolate coated,2,legumes
+caramel with nuts chocolate coated,2,grains
+gingerbread,2,grains
+rolo nestle,2,other
+vanilla fudge,2,other
+halavah,2,other
+praline,2,other
+fruit juice bar,2,other
+peanut brittle,2,legumes
+butterscotch,2,dairy
+chocolate coffee beans,2,legumes
+nougat with almonds,2,nuts_seeds
+carob,2,other
+peanut butter fudge,2,legumes
+sugar coated almonds,2,nuts_seeds
+chocolate coated marshmallow,2,grains
+raisins chocolate coated,2,grains
+chewing gum sugarless,2,other
+chewing gum,2,other
+chocolate syrup,2,other
+chocolate fudge syrup,2,other
+m ms milk chocolate mars,2,dairy
+milk chocolate with almonds,2,nuts_seeds
+chocolate fudge,2,other
+milk chocolate with rice cereal,2,dairy
+m ms peanut chocolate mars,2,legumes
+dark chocolate,2,other
+chocolate semisweet,0,other
+after eight mints nestle,2,other
+milk chocolate,2,dairy
+white chocolate,2,other
+chocolate,2,other
+twix mars,2,other
+kit kat nestle,2,other
+snickers mars,2,other
+milky way mars,2,dairy
+clif bar,2,other
+gum drops,2,other
+skittles wild berry mars,2,fruits
+skittles original mars,2,other
+skittles tropical mars,2,other
+fruit leather,2,other
+taffy,2,other
+eisbonbons mac iver,2,other
+caramels,2,other
+hard candy,2,other
+jellybeans,2,legumes
+jellies,2,other
+wheat germ toasted,2,grains
+crispy brown rice,2,grains
+bran flakes asda,2,other
+amaranth cooked,2,other
+triticale,0,other
+barley raw,2,grains
+bulgur dry,2,other
+cottonseed kernels roasted,0,nuts_seeds
+rice bran,0,grains
+chaptti roti indian bread,2,grains
+quinoa cooked,2,grains
+dar vida swiss original,2,other
+teff cooked,2,other
+couscous dry,2,other
+weetabix weetabix,0,other
+oat bran cooked,2,grains
+buckwheat cooked,2,grains
+millet puffed,2,other
+oat bran raw,2,grains
+popcorn oil popped,2,starchy_vegetables
+kamut cooked,2,other
+wheat bran,0,grains
+cheese popcorn,2,starchy_vegetables
+raisin bran crunch kelloggs,2,other
+couscous cooked,2,other
+multigrain cheerios general mills,2,other
+bulgur cooked,2,other
+popcorn air popped,2,starchy_vegetables
+teff raw,0,other
+spelt cooked,2,other
+millet raw,0,other
+popcorn unpopped,2,starchy_vegetables
+whole wheat cooked,2,grains
+wheat sprouted,2,grains
+whole wheat dry,2,grains
+caramel popcorn,2,starchy_vegetables
+wheat puffed,2,grains
+roggenmischbrot sonnenblumenkerne aldi,2,other
+wheat germ,2,grains
+microwave popcorn,2,starchy_vegetables
+millet cooked,2,other
+kamut raw,2,other
+wheat durum,0,grains
+sorghum,2,other
+white wheat,0,grains
+rye,0,other
+spelt raw,0,other
+buckwheat raw,2,grains
+honey cereali general mills,0,other
+barley cooked,2,grains
+oats,2,grains
+amaranth raw,2,other
+semolina,2,other
+quinoa dry,2,grains
+wheat shredded,2,grains
+cattail,2,other
+peanut granola bar,2,legumes
+vanilla bluberry bar kind,2,fruits
+coconut granola bar,2,other
+almond granola bar,2,nuts_seeds
+chocolate chip granola bar,2,other
+fruit granola bar,2,other
+granola bar,2,other
+peanut bar,2,legumes
+milk cereal bar,2,dairy
+almond rice bar,2,nuts_seeds
+fruit nut squares,2,other
+rice wheat cereal bar,2,grains
+crisped rice bar,2,grains
+brown rice raw,0,grains
+rice pilaf cooked,2,grains
+beef flavored rice raw,2,grains
+wild rice cooked,2,grains
+wild rice raw,0,grains
+congee with pork shrimp and squid plus egg,2,meat_poultry_seafood
+white rice pasta cooked,2,grains
+chicken flavored rice raw,2,grains
+instant white rice raw,2,grains
+rice crisps,2,grains
+parboiled white rice raw,2,grains
+instant white rice cooked,2,grains
+rice pilaf raw,2,grains
+rice cracker cake,2,grains
+parboiled white rice cooked,2,grains
+white rice steamed,2,grains
+brown rice cake,2,grains
+glutinous white rice raw,2,grains
+white rice pasta raw,2,grains
+glutinous white rice cooked,2,grains
+brown rice cooked,2,grains
+beef flavored rice cooked,2,grains
+white rice cooked,2,grains
+chicken flavored rice cooked,2,grains
+white rice raw,2,grains
+cheese imitation,0,dairy
+cheshire cheese,2,dairy
+monterey cheese,0,dairy
+edam cheese,2,dairy
+fontina cheese,2,dairy
+monterey cheese low fat,0,dairy
+colby cheese,0,dairy
+american cheese,2,dairy
+blue cheese,2,dairy
+nectarine,2,other
+kiwifruit gold,2,other
+prickly pear raw,2,legumes
+pineapple,2,fruits
+rowan,2,other
+muscadine grapes,2,fruits
+heidelbeeren jutro,2,other
+prunes stewed,2,other
+tangerine,2,other
+prunes,2,other
+lemon peel,2,other
+banana,2,fruits
+raspberries,2,other
+apricot,2,other
+strawberry guava,2,fruits
+kiwifruit green,2,other
+figs,2,other
+clementine,2,other
+orange,2,fruits
+bartlett pear,2,legumes
+red white currants,2,other
+blueberries,2,other
+mulberries,2,other
+java plum,2,other
+prune puree,2,other
+applesauce,2,fruits
+blackberries raw,2,other
+plum,2,other
+american grapes,2,fruits
+peach,2,legumes
+honeydew melon,2,fruits
+yellow plantain fried,2,starchy_vegetables
+rose hips,0,other
+lemons,2,other
+lime,2,other
+pomegranate,2,other
+gooseberries,2,other
+asian pear,2,legumes
+abiyuch,2,other
+horned melon kiwano,2,fruits
+fruit walnut salad mcdonalds,2,nuts_seeds
+grapefruit,2,fruits
+japanese persimmon,2,other
+wild raspberries,2,other
+pink lady apple,2,fruits
+maraschino cherries,2,other
+black currants,2,other
+plantain cooked,2,starchy_vegetables
+crab apple,2,fruits
+pom potes materne,2,other
+apple,2,fruits
+cantaloupe melon,2,fruits
+prickly pear cooked,2,legumes
+guava,2,other
+strawberries,2,other
+japanese persimmon dried,2,other
+watermelon,2,fruits
+elderberries,2,other
+kumquat,2,other
+orange peel,2,fruits
+pokeberry shoots cooked,2,fruits
+breadfruit,2,grains
+pear,2,legumes
+sour cherries,2,other
+plantain raw,2,starchy_vegetables
+blackberries frozen,2,other
+cherries,2,other
+plantain fried,2,starchy_vegetables
+carambola starfruit,2,other
+chayote cooked,2,other
+apple dippers mcdonalds,2,fruits
+white grapefruit,2,fruits
+cherimoya,2,other
+melon balls,2,fruits
+golden delicious apple,2,fruits
+pokeberry shoots raw,2,fruits
+cranberries,2,other
+quince,2,other
+chayote raw,2,other
+orange with peel,2,fruits
+chokecherries,2,other
+mango,2,other
+wild plum,2,other
+jeijoa,2,other
+groundcherries,2,other
+pesca,2,other
+persimmon,2,other
+grapes,2,fruits
+rambutan canned,2,other
+figs canned,2,other
+prunes canned,2,other
+pineapples canned,2,fruits
+prune plums canned,2,other
+tangerines canned,2,other
+fruit cocktail canned,2,other
+sour cherries canned,2,other
+mangosteen canned,2,other
+apricot juice,2,other
+strawberries canned,2,other
+peach canned,2,legumes
+fruit salad canned,2,other
+gooseberries canned,2,other
+grapefruit canned,2,fruits
+pear canned,2,legumes
+raspberries canned,2,other
+papaya canned,2,other
+grapes canned,2,fruits
+apple dried,2,fruits
+peach dried,2,legumes
+plantain chips,2,starchy_vegetables
+golden raisins,0,other
+raisins seeded,2,nuts_seeds
+zante currants dried,0,other
+pear dried,2,legumes
+raisins,2,other
+prune plums dried,2,other
+cranberries dried,2,other
+figs dried,2,other
+longans dried,2,other
+banana chips,2,fruits
+lychee dried,2,other
+apricot dried,2,other
+longan,2,other
+mamey sapote,2,other
+waxgourd cooked,2,other
+jackfruit,2,other
+loquats,2,other
+mammy apple mamey,0,fruits
+nance,2,other
+coconut whole coconut,0,other
+prickly pear,2,legumes
+lychee,2,other
+naranjilla lulo pulp,2,other
+coconut meat dried,2,other
+waxgourd raw,2,other
+surinam cherry pitanga,2,other
+passion fruit,2,other
+sapodilla,2,other
+pummelo,2,other
+coconut meat,0,other
+soursop,2,other
+papaya,2,other
+acerola cherry,2,other
+ohelo berries,2,other
+loganberries,2,other
+casaba melon,2,fruits
+durian,2,other
+coriander leaves raw,2,other
+garden cress raw,2,other
+pasilla peppers dried,2,red_orange_vegetables
+parsley dried,2,other
+ancho pepper dried,2,red_orange_vegetables
+coriander seeds,2,nuts_seeds
+dill weed dried,0,other
+borage,2,other
+epazote,2,other
+chives dried,2,other
+thyme fresh,2,other
+butterbur,2,dairy
+wasabi root,2,other
+rosemary dried,2,other
+ginger root,2,other
+white pepper,2,red_orange_vegetables
+cloves ground,2,other
+paprika,2,other
+mace ground,2,other
+bay leaf,2,other
+eppaw,2,other
+tarragon dried,2,other
+ginger ground,2,other
+savory ground,2,other
+black pepper,2,red_orange_vegetables
+spearmint fresh,2,legumes
+poultry seasoning,2,other
+nutmeg ground,2,other
+curry powder,2,other
+peppermint,2,red_orange_vegetables
+salt,2,other
+coriander leaves dried,2,other
+sage ground,2,other
+garlic powder,2,other
+dill weed fresh,2,other
+cardamom,2,other
+saffron,2,other
+allspice ground,2,other
+parsley fresh,2,other
+oregano dried,0,other
+marjoram dried,2,other
+chives raw,2,other
+fireweed leaves,2,other
+rosemary fresh,2,other
+garlic,2,other
+cinnamon ground,2,other
+chervil dried,2,other
+cayenne pepper,2,red_orange_vegetables
+turmeric ground,2,other
+mustard,2,other
+chili powder,2,other
+thyme dried,0,other
+spearmint dried,2,legumes
+basil dried,2,other
+dandelion greens cooked,2,other
+basil fresh,2,other
+dock,2,other
+garden cress cooked,2,other
+onion powder,2,other
+dandelion greens raw,2,other
+yokan,2,other
+fava beans cooked,2,legumes
+french beans raw,0,legumes
+chickpeas canned,2,legumes
+yellow beans cooked,2,legumes
+mung beans cooked,2,legumes
+white beans canned,2,legumes
+pink beans cooked,2,legumes
+pink beans raw,0,legumes
+navy beans raw,0,legumes
+snap beans cooked,2,legumes
+black eyed cowpeas raw,2,legumes
+edamame cooked,2,legumes
+black eyed cowpeas cooked,2,legumes
+hyacinth beans cooked,2,legumes
+cowpeas canned,2,legumes
+pinto beans cooked,2,legumes
+winged beans cooked,2,legumes
+pinto beans raw,0,legumes
+black turtle beans raw,0,legumes
+fava beans raw,0,legumes
+lima beans canned,2,legumes
+hyacinth beans raw,0,legumes
+white beans raw,0,legumes
+snap beans canned,2,legumes
+navy beans canned,2,legumes
+mung beans raw,0,legumes
+adzuki beans raw,0,legumes
+black turtle beans cooked,2,legumes
+pink lentils raw,0,legumes
+yellow beans raw,0,legumes
+white beans cooked,2,legumes
+lentils raw,0,legumes
+cranberry beans cooked,2,legumes
+chickpeas raw,0,legumes
+lentils cooked,2,legumes
+baked beans canned,2,legumes
+cranberry beans canned,2,legumes
+black beans cooked,2,legumes
+lima beans cooked,2,legumes
+mungo beans raw,0,legumes
+pigeon peas raw,0,legumes
+fava beans canned,2,legumes
+yellow snap beans raw,2,legumes
+snap beans raw,2,legumes
+yellow snap beans canned,2,legumes
+pigeon peas cooked,2,legumes
+catjang cowpeas raw,0,legumes
+navy beans cooked,2,legumes
+mothbeans raw,0,legumes
+cowpeas cooked,2,legumes
+mothbeans cooked,2,legumes
+french beans cooked,2,legumes
+lima beans raw,0,legumes
+winged beans raw,0,legumes
+adzuki beans cooked,2,legumes
+black beans raw,0,legumes
+catjang cowpeas cooked,2,legumes
+baby lima beans cooked,2,legumes
+cowpeas raw,2,legumes
+shellie beans canned,2,legumes
+yardlong beans raw,0,legumes
+pinto beans canned,2,legumes
+chickpeas cooked,2,legumes
+cranberry beans raw,0,legumes
+mungo beans cooked,2,legumes
+tamarinds,2,other
+yellow snap beans cooked,2,legumes
+yardlong beans cooked,2,legumes
+bacon beef steak,2,meat_poultry_seafood
+lamb foreshank raw,0,other
+bacon,2,other
+lamb rib cooked,0,other
+lamb shank raw,0,other
+scrapple,2,fruits
+chicken nuggets,2,meat_poultry_seafood
+ground lamb cooked,0,other
+lamb meat cooked,0,other
+meat extender,0,other
+lamb leg raw,0,other
+lamb loin cooked,2,other
+chicken patty,2,meat_poultry_seafood
+lamb shank roasted,2,other
+barbecue loaf,2,other
+lamb sirloin cooked,0,other
+poultry salad,2,other
+ground lamb raw,2,other
+lamb loin raw,2,other
+lamb sirloin raw,0,other
+sausage patty mcdonalds,2,other
+lamb foreshank cooked,2,other
+ham salad,2,other
+lamb rib raw,0,other
+lamb shoulder raw,0,other
+lamb meat raw,0,other
+lamb shoulder cooked,0,other
+mutton cooked,2,other
+lamb leg cooked,0,other
+beef stick,2,meat_poultry_seafood
+veal sirloin cooked,2,other
+veal rib cooked,2,other
+veal meat cooked,2,other
+beef rib roasted,2,meat_poultry_seafood
+veal sirloin raw,0,other
+beef top loin filet grilled,2,meat_poultry_seafood
+beef under blade steak cooked,0,meat_poultry_seafood
+mock tender steak raw,2,other
+ground beef cooked,2,meat_poultry_seafood
+ground beef raw,0,meat_poultry_seafood
+beef diced asda,2,meat_poultry_seafood
+veal rib raw,0,other
+ground veal raw,2,other
+t bone steak cooked,0,other
+veal leg round raw,0,other
+beef top sirloin steak raw,0,meat_poultry_seafood
+beef plate steak grilled,2,meat_poultry_seafood
+ground veal cooked,0,other
+veal leg round cooked,0,other
+porterhouse steak raw,0,other
+veal shank raw,0,other
+veal breast cooked,0,other
+corned beef canned,2,starchy_vegetables
+rib eye steak grilled,0,other
+veal shoulder raw,2,other
+t bone steak raw,0,other
+sirloin steak,2,other
+mock tender steak cooked,2,other
+beef round steak cooked,2,meat_poultry_seafood
+chuck blade roast raw,0,other
+beef shoulder steak raw,2,meat_poultry_seafood
+beef top blade cooked,2,meat_poultry_seafood
+corned beef cooked,2,starchy_vegetables
+beef round steak raw,0,meat_poultry_seafood
+beef shoulder steak grilled,2,meat_poultry_seafood
+chuck eye steak raw,0,other
+beef bottom round steak cooked,0,meat_poultry_seafood
+porterhouse steak cooked,2,other
+beef under blade steak raw,0,meat_poultry_seafood
+beef plate steak raw,0,meat_poultry_seafood
+beef meat canned,2,meat_poultry_seafood
+beef breakfast strips raw,2,meat_poultry_seafood
+beef brisket cooked,2,meat_poultry_seafood
+corned beef raw,0,starchy_vegetables
+beef mince meat asda,2,meat_poultry_seafood
+pastrami beef fat free,2,meat_poultry_seafood
+rib eye steak raw,0,other
+beef tenderloin steak cooked,2,meat_poultry_seafood
+chuck blade roast cooked,0,other
+cured beef dried,2,meat_poultry_seafood
+beef flank steak cooked,2,meat_poultry_seafood
+chuck eye steak grilled,0,other
+veal meat raw,0,other
+veal loin cooked,2,other
+veal loin raw,2,other
+veal shoulder cooked,2,other
+beef tenderloin steak raw,2,meat_poultry_seafood
+veal shank cooked,2,other
+beef brisket raw,0,meat_poultry_seafood
+pastrami beef,2,meat_poultry_seafood
+beef flank steak raw,2,meat_poultry_seafood
+beef top sirloin steak cooked,2,meat_poultry_seafood
+veal breast raw,0,other
+beef rib raw,0,meat_poultry_seafood
+beef jerky,2,meat_poultry_seafood
+beef breakfast strips cooked,2,meat_poultry_seafood
+pork olive loaf,2,meat_poultry_seafood
+beef luncheon meat jellied,2,meat_poultry_seafood
+turkey pastrami,2,meat_poultry_seafood
+pork salami,2,meat_poultry_seafood
+canadian style bacon raw,2,other
+honey loaf,2,other
+pork beef salami,2,meat_poultry_seafood
+beef pork bologna,2,meat_poultry_seafood
+pork beef salami cooked,2,meat_poultry_seafood
+pork breakfast strips raw,2,meat_poultry_seafood
+pickle pimiento loaf,2,other
+luxury loaf,2,other
+mortadella,2,other
+pork bologna,2,meat_poultry_seafood
+turkey salami cooked,2,meat_poultry_seafood
+pepperoni beef,2,red_orange_vegetables
+peppered loaf,2,red_orange_vegetables
+luncheon meat beef,2,meat_poultry_seafood
+lebanon bologna,2,other
+chicken pork bologna,2,meat_poultry_seafood
+turkey roll,2,meat_poultry_seafood
+beef salami cooked,2,meat_poultry_seafood
+yachtwurst cooked,2,other
+italian salami,2,other
+turkey ham,2,meat_poultry_seafood
+turkey bologna,2,meat_poultry_seafood
+sliced turkey breast,2,meat_poultry_seafood
+luncheon meat pork beef,2,meat_poultry_seafood
+beef bologna,2,meat_poultry_seafood
+turkey bacon cooked,2,meat_poultry_seafood
+ground emu cooked,2,other
+ostrich leg raw,2,other
+ostrich strip raw,2,other
+emu fillet cooked,0,other
+ostrich tenderloin raw,2,other
+emu drums cooked,0,other
+green turtle raw,2,other
+ground bison cooked,2,other
+goat meat raw,0,grains
+ground emu raw,2,other
+ground ostrich raw,2,other
+ostrich tip cooked,2,other
+caribou cooked,2,other
+ground ostrich cooked,2,other
+ostrich leg cooked,2,other
+ostrich top loin cooked,2,other
+ostrich strip cooked,2,other
+ostrich tip raw,2,other
+ostrich round raw,2,other
+ground bison raw,2,other
+ostrich fan raw,2,other
+ostrich top loin raw,2,other
+veal brain cooked,0,other
+veal tongue cooked,2,other
+beef heart cooked,2,meat_poultry_seafood
+turkey liver cooked,2,meat_poultry_seafood
+veal thymus cooked,2,other
+beef brain cooked,0,meat_poultry_seafood
+beef pancreas cooked,0,meat_poultry_seafood
+beef tripe cooked,2,meat_poultry_seafood
+chicken gizzard cooked,2,meat_poultry_seafood
+pork pancreas cooked,0,meat_poultry_seafood
+beef tongue cooked,2,meat_poultry_seafood
+lamb heart cooked,2,other
+beef spleen cooked,0,meat_poultry_seafood
+veal kidneys cooked,2,other
+chicken heart cooked,2,meat_poultry_seafood
+lamb tongue cooked,2,other
+veal heart cooked,2,other
+chicken liver cooked,2,meat_poultry_seafood
+lamb pancreas cooked,2,other
+veal spleen cooked,0,other
+lamb liver cooked,0,other
+turkey gizzard cooked,2,meat_poultry_seafood
+lamp spleen cooked,0,other
+turkey heart cooked,2,meat_poultry_seafood
+beef liver cooked,0,meat_poultry_seafood
+lamb lungs cooked,2,other
+pork brain cooked,0,meat_poultry_seafood
+goose liver,2,other
+pork kidneys cooked,2,meat_poultry_seafood
+lamb brain cooked,0,other
+pork heart cooked,2,meat_poultry_seafood
+lamb kidneys cooked,0,other
+beef lungs cooked,2,meat_poultry_seafood
+veal pancreas cooked,0,other
+pork liver cooked,0,meat_poultry_seafood
+beef kidneys cooked,2,meat_poultry_seafood
+turkey giblets cooked,2,meat_poultry_seafood
+duck liver raw,2,other
+veal liver cooked,0,other
+pork lungs cooked,2,meat_poultry_seafood
+veal lungs cooked,2,other
+beef thymus cooked,0,meat_poultry_seafood
+ham,2,other
+pork meat cooked,2,meat_poultry_seafood
+bacon roasted,2,other
+pork top loin roasts raw,1,meat_poultry_seafood
+pork blade roll raw,2,meat_poultry_seafood
+pork backribs raw,0,meat_poultry_seafood
+pork spareribs cooked,0,meat_poultry_seafood
+pork stomach cooked,2,meat_poultry_seafood
+honey smoked ham cooked,2,other
+boston butt steak raw,0,other
+pork sirloin chops cooked,2,meat_poultry_seafood
+pork country style ribs raw,2,meat_poultry_seafood
+ham patties,2,other
+pork feet cooked,2,meat_poultry_seafood
+ground pork cooked,0,meat_poultry_seafood
+pork centre loin chops cooked,2,meat_poultry_seafood
+pork leg cap steak cooked,2,meat_poultry_seafood
+pork blade chops raw,2,meat_poultry_seafood
+pork tenderloin raw,0,meat_poultry_seafood
+pork sirloin chops raw,0,meat_poultry_seafood
+pork leg cap steak raw,2,meat_poultry_seafood
+pork carcass raw,0,meat_poultry_seafood
+pork splean cooked,0,meat_poultry_seafood
+chopped ham,2,other
+pork centre loin chops raw,2,meat_poultry_seafood
+pork blade chops cooked,2,meat_poultry_seafood
+boston butt steak cooked,2,other
+pork meat raw,2,meat_poultry_seafood
+pork top loin chops raw,2,meat_poultry_seafood
+pork blade steak braised,0,meat_poultry_seafood
+pork boston steaks cooked,2,meat_poultry_seafood
+bacon cooked,2,other
+pickled pork hocks,2,meat_poultry_seafood
+pork boston roast cooked,0,meat_poultry_seafood
+canadian style bacon grilled,2,other
+ham steak,2,other
+pork backfat,0,meat_poultry_seafood
+bacon baked,2,other
+pork arm picnic raw,1,meat_poultry_seafood
+salt pork raw,2,meat_poultry_seafood
+pork arm picnic cooked,1,meat_poultry_seafood
+pork top loin chops cooked,2,meat_poultry_seafood
+ground pork raw,2,meat_poultry_seafood
+pork shoulder raw,0,meat_poultry_seafood
+pork chitterlings cooked,2,meat_poultry_seafood
+pork breakfast strips cooked,2,meat_poultry_seafood
+pork blade roll roasted,0,meat_poultry_seafood
+pork tail cooked,0,meat_poultry_seafood
+pork centre rib roasts raw,2,meat_poultry_seafood
+pork centre rib roasts roasted,0,meat_poultry_seafood
+minced ham,2,other
+ham roasted,2,other
+pork loin raw,2,meat_poultry_seafood
+pork backribs roasted,0,meat_poultry_seafood
+pork belly raw,0,meat_poultry_seafood
+ham raw,2,other
+ham extra lean,2,other
+pork feet pickled,2,meat_poultry_seafood
+pork shoulder cooked,2,meat_poultry_seafood
+pork top loin roasts roasted,0,meat_poultry_seafood
+pork skin,2,meat_poultry_seafood
+pork country style ribs cooked,2,meat_poultry_seafood
+pork blade steak raw,0,meat_poultry_seafood
+pork tenderloin cooked,2,meat_poultry_seafood
+pork loin cooked,2,meat_poultry_seafood
+pork ears cooked,2,meat_poultry_seafood
+pork tongue cooked,2,meat_poultry_seafood
+pork spareribs raw,1,meat_poultry_seafood
+ham patties grilled,2,other
+chicken skin roasted,2,meat_poultry_seafood
+turkey breast raw,1,meat_poultry_seafood
+ground turkey raw,2,meat_poultry_seafood
+chicken wing cooked,2,meat_poultry_seafood
+turkey roast roasted,2,meat_poultry_seafood
+pheasant meat raw,0,other
+chicken back raw,2,meat_poultry_seafood
+chicken back cooked,2,meat_poultry_seafood
+chicken leg fried,2,meat_poultry_seafood
+chicken feet cooked,0,meat_poultry_seafood
+turkey steak fried,2,meat_poultry_seafood
+turkey taco meat cooked,2,meat_poultry_seafood
+chicken leg raw,0,meat_poultry_seafood
+chicken meat raw,0,meat_poultry_seafood
+chicken neck cooked,2,meat_poultry_seafood
+chicken drumstick fried,2,meat_poultry_seafood
+quail egg,2,other
+duck meat cooked,2,other
+chicken wing roasted,2,meat_poultry_seafood
+quail meat cooked,0,other
+goose meat cooked,2,other
+chicken breast cooked,2,meat_poultry_seafood
+chicken neck raw,2,meat_poultry_seafood
+duck egg,2,other
+pheasant breast raw,0,other
+duck meat raw,1,other
+squab meat raw,2,other
+chicken drumstick raw,2,meat_poultry_seafood
+turkey meat roasted,2,meat_poultry_seafood
+chicken breast raw,2,meat_poultry_seafood
+ground chicken cooked,0,meat_poultry_seafood
+turkey wing cooked,2,meat_poultry_seafood
+goose meat raw,1,other
+turkey breast roasted,1,meat_poultry_seafood
+chicken fajita strips,2,meat_poultry_seafood
+crispy chicken strips tyson,2,meat_poultry_seafood
+chocolate pudding fat free,2,other
+tapioca pudding,2,other
+tapioca pudding fat free,2,other
+rice pudding,2,grains
+corn pudding,2,starchy_vegetables
+chocolate pudding,2,other
+lemon pudding,2,other
+vanilla pudding,2,other
+profeel proteiinirahka valio,2,other
+cottage cheese creamed,2,dairy
+zaziki milfina,2,other
+cottage cheese low fat,2,dairy
+cottage cheese nonfat,2,dairy
+vanilla yogurt low fat,2,dairy
+classique yogurt plain 2 liberte,2,dairy
+yoplait light strawberry yogurt yoplait,2,fruits
+vanilla yogurt,2,dairy
+chocolate yogurt,2,dairy
+yogurt parfait,2,dairy
+yogurt,2,dairy
+chocolate frozen yogurt,2,dairy
+frozen yogurt,2,dairy
+yogurt low fat,2,dairy
+vanilla yoghurt oikos,2,other
+fruit yogurt,2,dairy
+danone low fat alsafi,0,other
+fruit n yogurt parfait mcdonalds,2,dairy
+triple zero greek yogurt dannon oikos,2,dairy
+greek yogurt,2,dairy
+chocolate rasberry protein mini proteinfx,2,fruits
+gushers fruit gushers,2,other
+egg fried,2,other
+glucerna abbott,2,other
+sports drink,2,other
+peanut butter cookie protein syntha 6,2,legumes
+hanfprotein pulver rohkostqualitat veganz,2,other
+smoothie high protein creamy chocolate slimfast,1,other
+egg large,2,other
+boysenberries frozen,2,other
+malt beverage,2,other
+chocolate powder for milk,2,dairy
+vegetable fruit juice,2,other
+cocoa powder unsweetened,2,other
+coconut milk,2,dairy
+cocoa powder,2,other
+rice drink,2,grains
+coconut water,2,other
+caramel med iced coffee dunkin donuts,2,other
+instant coffee with water decaffeinated,2,other
+instant coffee powder,0,other
+instant coffee powder decaffeinated,2,other
+instant cappuccino powder,2,other
+coffee decaffeinated,2,other
+espresso decaffeinated,2,other
+instant coffee with water,2,other
+coffee,2,other
+espresso,2,other
+whey protein powder vanilla eas,2,other
+energy drink sugar free red bull,2,other
+powerade coca cola,2,other
+amp energy pepsi,2,other
+gatorade g2 pepsi,2,other
+amp energy sugar free pepsi,2,other
+energy drink red bull,0,other
+powerade zero ion4 coca cola,2,other
+full throttle coca cola,2,other
+passion fruit juice purple,2,other
+pomegranate juice,2,other
+cranberry apricot juice,2,fruits
+pineapple juice,2,fruits
+passion fruit juice yellow,2,other
+orange apricot juice,2,fruits
+tangerine juice,2,other
+orange juice,2,fruits
+grapefruit juice,2,fruits
+pineapple grapefruit juice,2,fruits
+tamarind nectar,2,other
+apple juice,2,fruits
+limeade,2,other
+guava nectar,2,other
+orange grapefruit juice,2,fruits
+orange juice sainsburys,2,fruits
+cranberry apple juice,2,fruits
+pineapple orange juice,2,fruits
+pear nectar,2,legumes
+blackberry juice,2,fruits
+lemon juice,2,other
+cranberry grape juice,2,fruits
+citrus fruit juice,2,other
+prune juice,2,other
+guanabana nectar,2,other
+fruit juice,2,other
+horchata,2,other
+fruit punch,2,other
+apricot nectar,2,other
+orangensaft ja,2,fruits
+fruchtcocktail granini,2,other
+peach nectar,2,legumes
+orange pineapple juice,2,fruits
+cranberry juice,2,fruits
+white grapefruit juice,2,fruits
+mango nectar,2,other
+acerola cherry juice,0,other
+apple juice concentrate,2,fruits
+papaya nectar,2,other
+apple juice martinellis,2,fruits
+lime juice,2,other
+grape juice,2,fruits
+water dannon,2,other
+tap water,2,other
+table water,2,other
+fruit flavored water,2,other
+water,2,other
+cola light coca cola,2,other
+lemon lime soda,2,other
+tonic water,2,other
+lemonade low calorie,2,other
+ginger ale,2,other
+ice tea lemon flavor nestle,2,other
+sprite coca cola,2,other
+cola coca cola,2,other
+cola,2,other
+cream soda,2,other
+club soda,2,other
+pink lemonade,2,other
+grape soda,2,fruits
+cola without caffeine coca cola,2,other
+white lemonade,2,other
+chocolate soda,2,other
+sweet tea lipton,2,other
+hibiscus tea,2,other
+instant lemon tea,2,other
+pesca tea santal,2,other
+instant lemon tea sweetened,2,other
+tea with milk and sugar yorkshire,2,dairy
+tea blueberry muffin tekanne,2,fruits
+chamomile tea,2,other
+black tea,2,other
+herb tea,2,other
+clam tomato juice,2,red_orange_vegetables
+tomato juice,2,red_orange_vegetables
+vegetable juice,2,other
+tomato vegetable juice,2,red_orange_vegetables
+carrot juice,2,red_orange_vegetables
+acorn dried,2,starchy_vegetables
+fenugreek seeds,2,nuts_seeds
+peanut topping mcdonalds,2,legumes
+beechnuts dried,2,other
+breadnut tree seeds raw,2,nuts_seeds
+cumin seeds,2,nuts_seeds
+pili nuts dried,0,other
+hazelnuts roasted,2,other
+lupins cooked,2,other
+hazelnuts blanched,2,other
+brazilnuts dried,2,other
+sunflower seeds dry roasted,2,nuts_seeds
+ginkgo nuts canned,2,other
+peanuts cooked,0,legumes
+pumpkin squash seeds dried,0,red_orange_vegetables
+cashew nuts raw,2,nuts_seeds
+sunflower seeds dried,0,nuts_seeds
+lotus seeds dried,2,nuts_seeds
+butternuts dried,0,dairy
+sesame seeds dried,2,nuts_seeds
+breadfruit seeds,2,nuts_seeds
+pinyon pine nuts dried,2,other
+pine nuts dried,0,other
+flaxseeds,2,nuts_seeds
+safflower seed kernels dried,2,nuts_seeds
+pistachio nuts raw,0,nuts_seeds
+peanuts raw,0,legumes
+poppy seeds,2,nuts_seeds
+valencia peanuts raw,0,legumes
+spanish peanuts,0,legumes
+dill seeds,2,nuts_seeds
+caraway seeds,2,nuts_seeds
+acorn raw,2,starchy_vegetables
+almonds roasted,2,nuts_seeds
+lotus seeds raw,2,nuts_seeds
+chestnuts cooked,2,other
+alfalfa seeds,2,nuts_seeds
+virginia peanuts roasted,2,legumes
+hazelnuts raw,0,other
+anise seeds,2,nuts_seeds
+macadamia nuts roasted,2,other
+studentenfutter alnatura,2,other
+pumpkin squash seeds roasted,2,red_orange_vegetables
+water chestnut raw,2,other
+chestnuts roasted,2,other
+ginkgo nuts raw,2,other
+almonds raw,2,nuts_seeds
+peanuts roasted,2,legumes
+sunflower seeds toasted,0,nuts_seeds
+sisymbrium seeds,0,nuts_seeds
+breadnut tree seeds dried,0,nuts_seeds
+pecans raw,0,other
+chia seeds dried,2,nuts_seeds
+japanese chestnuts roasted,2,other
+sesame seeds toasted,2,nuts_seeds
+cashew nuts roasted,2,nuts_seeds
+lupins raw,0,other
+mustard seeds ground,2,nuts_seeds
+mixed nuts roasted,2,other
+salat mix alestro,2,other
+chestnuts raw,2,other
+pistachio nuts roasted,2,nuts_seeds
+walnut,2,nuts_seeds
+celery seeds,2,nuts_seeds
+hickorynuts dried,0,other
+spanish peanuts roasted,0,legumes
+woca seeds dried,2,nuts_seeds
+pecans roasted,2,other
+fennel seeds,2,nuts_seeds
+chinese chestnuts roasted,2,other
+watermelon seed kernels dried,0,fruits
+macadamia nuts raw,2,other
+pectin,2,other
+black walnut dried,2,nuts_seeds
+water chestnut canned,2,other
+ginkgo nuts dried,2,other
+virginia peanuts raw,0,legumes
+valencia peanuts roasted,2,legumes
+nesfit diet cereal nestle,2,other
+corn grits cooked,2,starchy_vegetables
+amaranth flakes,2,other
+granola,2,other
+muesli with fruit nuts,0,other
+muesli master crumble,2,other
+bran flakes,2,other
+nut cereal,2,other
+corn flakes,2,starchy_vegetables
+corn grits dry,2,starchy_vegetables
+margarine with yoghurt,2,other
+sunflower seed butter,2,nuts_seeds
+hazelnut oil,2,other
+menhaden fish oil,0,meat_poultry_seafood
+cod liver fish oil,2,meat_poultry_seafood
+sardine oil,2,other
+cupu assu oil,2,other
+lard,2,other
+sesame butter,2,dairy
+margarine spread,2,other
+lard vegetable oil,2,other
+shortening,2,other
+vegetable oil spread,2,other
+cottonseed oil,2,nuts_seeds
+vegetable oil spread fat free,2,other
+soy margarine,2,legumes
+margarine with salt,2,other
+margarine,2,other
+salmon fish oil,2,meat_poultry_seafood
+nutmeg butter oil,0,dairy
+almond butter,2,nuts_seeds
+sour cream shoprite,2,other
+ucuhuba butter oil,2,dairy
+chicken fat,2,meat_poultry_seafood
+herring fish oil,2,meat_poultry_seafood
+bacon grease,2,other
+turkey fat,2,meat_poultry_seafood
+beef tallow,2,meat_poultry_seafood
+goose fat,2,other
+duck fat,2,other
+mutton tallow,2,other
+grapeseed oil,2,fruits
+sheanut oil,0,other
+almond oil,2,nuts_seeds
+sunflower oil,2,other
+cashew butter,2,nuts_seeds
+canola oil,2,other
+babassu oil,0,other
+teaseed oil,2,nuts_seeds
+avocado oil,2,other
+vegetable palm kernel oil,2,other
+coconut oil,2,other
+safflower oil,2,other
+vegetable oil,2,other
+apricot kernel oil,2,other
+peanut oil,2,legumes
+poppyseed oil,2,nuts_seeds
+flaxseed oil,2,nuts_seeds
+tomatoseed oil,0,red_orange_vegetables
+wheat germ oil,0,grains
+sesame oil,2,other
+corn granola oil,2,starchy_vegetables
+cocoa butter oil,2,dairy
+olive oil,2,other
+palm kernel oil,2,other
+mustard oil,2,other
+rice bran oil,2,grains
+vegetable macaroni dry,2,other
+chow mein noodles,2,other
+chinese noodles,2,other
+vegetable macaroni cooked,2,other
+corn pasta dry,2,starchy_vegetables
+egg noodles dry,2,other
+whole wheat spaghetti dry,2,grains
+japanese soba noodles dry,2,other
+rice noodles dry,2,grains
+spinach spaghetti dry,2,leafy_greens
+egg noodles cooked,2,other
+japanese somen noodles cooked,2,other
+whole wheat macaroni dry,2,grains
+pasta marinara and ground beef sauce,2,grains
+macaroni raw,2,other
+spaghetti dry,2,other
+fusilli cucina,2,other
+japanese somen noodles dry,2,other
+pasta cooked,2,grains
+macaroni cooked,2,other
+spinach egg noodles dry,2,leafy_greens
+japanese soba noodles cooked,2,other
+rice noodles cooked,2,grains
+whole wheat macaroni cooked,2,grains
+spaghetti cooked,2,other
+whole wheat spaghetti cooked,2,grains
+waffle,2,other
+baked taco shell,2,other
+puff pastry,0,other
+blueberry muffin,2,fruits
+bread crumbs,2,grains
+warm cinnamon roll mcdonalds,2,other
+corn muffin,2,starchy_vegetables
+tortilla,2,other
+croutons seasoned,2,other
+buttermilk waffle,2,dairy
+flour tortilla,2,other
+glazed donut,2,other
+corn tortilla,2,starchy_vegetables
+muffin,2,other
+croutons,2,other
+donut with jelly filling,2,other
+sweet cinnamon rolls,2,other
+oat bran muffin,2,grains
+french cruller donut,2,other
+pancakes,2,other
+chocolate donut,2,other
+sweet cheese rolls,2,dairy
+eclair,2,other
+donut with cream filling,2,other
+fruit toaster pastry,2,other
+donut,2,other
+pancakes whole wheat,2,grains
+keikitos,2,other
+zwieback,2,other
+chocolate coated donut,2,grains
+waffle toasted,2,other
+cinnamon toaster pastry,2,other
+wheat bran bread,2,grains
+white bread,2,grains
+oat bran bread,2,grains
+whole wheat bread natures own,2,grains
+high protein bread dr zaks,2,grains
+wheat bread,2,grains
+egg bread toasted,2,grains
+butter toastbrot ja,2,dairy
+vienna bread toasted,2,grains
+vienna bread,2,grains
+protein bread,2,grains
+banana bread,2,fruits
+rice bran bread,2,grains
+white fibre wonder bread,2,grains
+focaccia,2,other
+oat bran bread toasted,2,grains
+rye bread,2,grains
+wheat germ bread,2,grains
+protein bread toasted,2,grains
+oatmeal bread,2,grains
+arepa,2,other
+raisin bread toasted,2,grains
+cracked wheat bread,2,grains
+garlic bread,2,grains
+rye bread toasted,2,grains
+whole wheat bread,2,grains
+whole wheat bread toasted,2,grains
+pan dulce bread,2,grains
+rice bran bread toasted,2,grains
+pita bread whole wheat,2,grains
+wheat germ bread toasted,2,grains
+pumpernickel bread,2,grains
+frybread,2,grains
+white bread toasted,2,grains
+piki bread,2,grains
+wheat bread toasted,2,grains
+pita bread,2,grains
+potato bread,2,starchy_vegetables
+egg bread,2,grains
+oatmeal bread toasted,2,grains
+cheese bread,2,dairy
+pumpernickel bread toasted,2,grains
+raisin bread,2,grains
+pumpernickel roll,2,other
+cinnamon raisin bagel,2,other
+english muffin,2,other
+rye dinner roll,2,other
+english muffin whole wheat,2,grains
+dinner roll whole wheat,2,grains
+dinner roll,2,other
+hotdog roll,2,other
+bagel,2,other
+oat bran bagel,2,grains
+pain au chocolat de la boulangerie,2,other
+egg bagel,2,other
+english muffin toasted,2,other
+english muffin whole wheat toasted,2,grains
+biscuit,2,other
+french roll,2,other
+oat bran dinner roll,2,grains
+pecan shortbread cookies,2,grains
+oatmeal cookies,2,grains
+chocolate wafers,2,other
+vanilla wafers low fat,2,other
+chocolate chip cookies mcdonalds,2,other
+gingersnap cookies,2,other
+biscotti abbracci mulino bianco,2,other
+chocolate chip cookie,2,other
+brownie,2,other
+shortbread cookies,2,grains
+oatmeal cookies with raisins,2,grains
+peanut butter sandwich cookies,2,legumes
+sugar cookies,2,other
+chocolate covered graham crackers,2,other
+raisin cookies,2,other
+vanilla wafers,2,other
+graham crackers,2,other
+peanut butter cookies,2,legumes
+vanilla sandwich cookie,2,other
+sugar wafers with creme filling,2,other
+cheese puffs,2,dairy
+saltine crackers,2,other
+trail mix,2,other
+corn cones,2,starchy_vegetables
+chocolate pretzels,2,other
+french toast sticks,2,other
+crackers,2,other
+sesame sticks,2,other
+cheese crackers,2,dairy
+oriental rice cracker mix,2,grains
+breadsticks,2,grains
+milk crackers,2,dairy
+matzo crackers whole wheat,2,grains
+matzo crackers with egg,2,other
+granola bites,2,other
+crackers whole wheat,2,grains
+tropical trail mix,2,other
+soft pretzels,2,other
+corn tostada shell,2,starchy_vegetables
+matzo crackers,2,other
+sesame crunch,2,other
+trail mix with chocolate chips,0,other
+cracker meal,2,other
+puffed rice,2,grains
+filinchen gutena,2,other
+melba toast crackers,2,other
+matzo crackers with egg onion,2,other
+cornnuts,2,starchy_vegetables
+bagel chips,2,other
+pretzels,2,other
+potato raw,2,starchy_vegetables
+gatto di patate home made,2,other
+baked potato,2,starchy_vegetables
+potato sticks,2,starchy_vegetables
+potato cooked,2,starchy_vegetables
+vivaldi potatoes sainsburys,2,starchy_vegetables
+potato ham chowder soup,2,starchy_vegetables
+russet potato raw,2,starchy_vegetables
+russet potato baked,2,starchy_vegetables
+french fries,2,other
+potato scalloped,2,starchy_vegetables
+cottage fries,2,other
+mashed potatoes,2,starchy_vegetables
+mashed potato with milk and butter,2,starchy_vegetables
+red potato raw,2,starchy_vegetables
+potato pancake,2,starchy_vegetables
+potato puffs,2,starchy_vegetables
+red potato baked,2,starchy_vegetables
+potatoes canned,2,starchy_vegetables
+potato skin raw,2,starchy_vegetables
+shoestring french fries,2,other
+hash brown potato,2,starchy_vegetables
+baked chips lays,2,other
+corn chips,2,starchy_vegetables
+nacho cheese tortilla chips low fat,2,dairy
+corn chips barbecue,0,starchy_vegetables
+corn chips unsalted,2,starchy_vegetables
+potato chips fat free,0,starchy_vegetables
+sweet chilli kettle baked chips,2,other
+taro chips,2,other
+potato chips reduced fat,0,starchy_vegetables
+onion snacks,2,other
+potato chips cheese,0,starchy_vegetables
+yuca cassava chips,2,starchy_vegetables
+tortilla chips low fat,2,other
+ranch flavor tortilla chips,0,other
+potato chips,2,starchy_vegetables
+tortilla chips,2,other
+sweet potato chips,2,red_orange_vegetables
+nacho cheese tortilla chips,2,dairy
+vegetable chips,2,other
+taco flavor tortilla chips,0,other
+potato chips barbecue,0,starchy_vegetables
+pita chips,2,other
+potato chips sour cream and onion,0,starchy_vegetables
+adobo fresco,0,other
+chili pepper sauce red,2,red_orange_vegetables
+creamy ranch sauce mcdonalds,2,other
+catsup,2,other
+chili pepper sauce green,2,red_orange_vegetables
+red wine vinegar,2,other
+fish sauce,2,meat_poultry_seafood
+coleslaw dressing reduced fat,2,other
+sour dressing,2,other
+guava sauce cooked,2,other
+pizza sauce,2,other
+sweetn sour sauce mcdonalds,2,other
+nance syrup,2,other
+french dressing reduced fat,2,other
+peppercorn dressing,2,red_orange_vegetables
+sorghum syrup,2,other
+ranch dressing fat free,2,other
+caesar dressing low calorie,2,other
+sweet sour dressing,2,other
+mayonnaise imitation fat free,2,other
+sofrito,2,other
+turkey gravy instant,2,meat_poultry_seafood
+teriyaki sauce,2,other
+tomato sauce,2,red_orange_vegetables
+barbecue sauce kraft,2,other
+cranberry sauce sweetened,2,fruits
+coleslaw dressing,2,other
+onion gravy dry,2,other
+corn syrup light,2,starchy_vegetables
+bacon tomato dressing,2,red_orange_vegetables
+pancake syrup,2,other
+balsamic vinegar,2,other
+ranch dressing reduced fat,2,other
+barbecue sauce mcdonalds,2,other
+vinegar oil dressing,2,other
+poppyseed dressing,2,nuts_seeds
+honey mustard dressing,2,other
+french dressing fat free,2,other
+vinegar,2,other
+spray dressing,2,other
+honey mustard dressing fat free,2,other
+mushroom gravy,2,other
+white sauce,2,other
+marinara pasta sauce,2,grains
+tomato sauce with mushrooms,2,red_orange_vegetables
+pork gravy powder,2,meat_poultry_seafood
+beef gravy,2,meat_poultry_seafood
+green goddess dressing,2,other
+salsa con queso,2,other
+cocktail sauce,2,other
+worcestershire sauce,2,other
+barbecue sauce,2,other
+tomato sauce with onions,2,red_orange_vegetables
+brown gravy dry,2,other
+blue cheese dressing light,2,dairy
+spanish tomato sauce,2,red_orange_vegetables
+oyster sauce,2,other
+cheese sauce,2,dairy
+hoisin sauce,2,other
+pickle relish,2,other
+tomato sauce with herbs cheese,2,red_orange_vegetables
+french dressing,2,other
+mayonnaise hellmanns,2,other
+canadian maple syrup,2,other
+maple syrup,2,other
+barbecue sauce bulls eye,2,other
+ranch dressing,2,other
+tomato ketchup mp,2,red_orange_vegetables
+mayonnaise light,2,other
+mayonnaise dressing,2,other
+malt syrup,2,other
+gravy dry,2,other
+cranberry orange relish,2,fruits
+caesar dressing,2,other
+italian dressing,2,other
+brown gravy instant,2,other
+roquefort cheese dressing,2,dairy
+blue cheese dressing,2,dairy
+duck sauce,2,other
+au jus,2,other
+corn syrup dark,2,starchy_vegetables
+buttermilk dressing light,2,dairy
+cider vinegar,2,other
+tartar sauce,2,other
+pepper hot sauce,2,red_orange_vegetables
+tomato chili sauce,2,red_orange_vegetables
+turkey gravy dry,2,meat_poultry_seafood
+salsa sauce,2,other
+steak sauce,2,other
+molasses,2,other
+italian dressing fat free,2,other
+plum sauce,2,other
+chow mein stir fry master foods,2,other
+beef gravy instant,2,meat_poultry_seafood
+horseradish,2,other
+grenadine,2,other
+tabasco sauce,2,other
+sweet sour sauce,2,other
+salsa verde,2,other
+miso,2,other
+sprouted soybean cooked,2,legumes
+soy flour roasted,0,legumes
+soy flour low fat,0,legumes
+green soybean cooked,2,legumes
+azumaya tofu vitasoy,2,legumes
+soy proteins isolate,2,legumes
+tofu yogurt,2,dairy
+bacon meatless,0,other
+meatless chicken fried,2,meat_poultry_seafood
+soymilk,2,legumes
+soy vermicelli,2,legumes
+tofu fried,2,other
+tempeh,2,other
+koyadofu,2,other
+meatless meatloaf,2,other
+soya vanille joghurt alpro,2,legumes
+soybean curd cheese,0,legumes
+soy sauce,2,legumes
+soybean dry roasted,2,legumes
+soybean oil,2,legumes
+meatless chicken,2,meat_poultry_seafood
+soybean cooked,2,legumes
+soymilk nonfat,2,legumes
+soy flour,2,legumes
+soybean lecithin oil,2,legumes
+tofu raw,0,other
+soy chips,2,legumes
+green soybean raw,0,legumes
+soy proteins concentrate,2,legumes
+soybean margarine,2,legumes
+chocolate soymilk nonfat,2,legumes
+okara,2,other
+meatless meatballs,2,other
+vanilla soymilk,2,legumes
+soy meal raw,0,legumes
+soymilk low fat,2,legumes
+sprouted soybean raw,2,legumes
+soybean raw,0,legumes
+tempeh cooked,2,other
+vanilla soymilk light,2,legumes
+chocolate soymilk,2,legumes
+soy oil,2,legumes
+natto,2,other
+chrysanthemum raw,2,other
+gourd cooked,2,other
+cauliflower raw,2,cruciferous
+red cabbage raw,2,cruciferous
+broccoli raab raw,2,cruciferous
+napa cabbage cooked,2,cruciferous
+kelp,2,other
+shallots raw,2,other
+bamboo shoots raw,2,other
+jute cooked,2,other
+red lettuce,2,leafy_greens
+broccoli cooked,2,cruciferous
+romanesco raw,2,other
+eggplant raw,2,other
+leeks raw,2,other
+lemongrass citronella,2,other
+pumpkin cooked,2,red_orange_vegetables
+celery cooked,2,other
+serrano pepper,2,red_orange_vegetables
+nopales raw,2,other
+sweet potato leaves cooked,2,red_orange_vegetables
+eggplant cooked,2,other
+asparagus cooked,2,other
+rutabaga cooked,2,other
+parsnips raw,2,other
+sour pickles,2,other
+turnip greens cooked,2,other
+jerusalem artichokes,2,other
+collard raw,2,leafy_greens
+chrysanthemum cooked,2,other
+oriental radish dried,0,other
+tomatillos,2,other
+taro shoots raw,2,other
+acorn squash raw,2,starchy_vegetables
+leeks dried,2,other
+cabbage raw,2,cruciferous
+sweet red peppers cooked,2,red_orange_vegetables
+sweet red peppers raw,2,red_orange_vegetables
+cucumber peeled,2,other
+purslane raw,2,other
+peas onions cooked,2,legumes
+tomato cooked,2,red_orange_vegetables
+taro shoots cooked,2,other
+scots kale raw,2,leafy_greens
+artichoke raw,2,other
+navy bean sprouts raw,2,legumes
+sweet pickles,2,other
+oriental radish cooked,2,other
+sweet potato leaves raw,2,red_orange_vegetables
+irishmoss,2,other
+drumstick leaves cooked,2,other
+winter squash raw,2,other
+pumpkin raw,2,red_orange_vegetables
+chicory greens,2,other
+spinach cooked,2,leafy_greens
+radish pickled,2,other
+sweet onion,2,other
+salsify cooked,2,other
+radish seeds sprouted,2,nuts_seeds
+turnips raw,2,other
+burdock root raw,2,other
+red cabbage cooked,2,cruciferous
+jute raw,2,other
+hot chile pepper dried,2,red_orange_vegetables
+salsify raw,2,other
+crookneck squash raw,2,other
+indian squash cooked,2,other
+poi,2,other
+sesbania flower cooked,2,other
+acorn squash cooked,2,starchy_vegetables
+cauliflower cooked,2,cruciferous
+crookneck squash cooked,2,other
+laver seaweed,2,other
+mountain yam cooked,2,starchy_vegetables
+pumpkin flowers raw,2,red_orange_vegetables
+mustard greens raw,2,other
+arrowhead,2,other
+japanese cabbage,2,cruciferous
+mung bean sprouts cooked,2,legumes
+scallop squash cooked,2,other
+pumpkin leaves cooked,2,red_orange_vegetables
+hungarian pepper,2,red_orange_vegetables
+sweet potato baked,2,red_orange_vegetables
+chinese cabbage pe tsai raw,2,cruciferous
+taro raw,2,other
+yam bean jicama,2,legumes
+olives,2,other
+mustard greens cooked,2,other
+pumpkin flowers cooked,2,red_orange_vegetables
+tree fern cooked,2,other
+yellow corn raw,0,starchy_vegetables
+endive,2,other
+wakame,2,other
+tahitian taro raw,2,other
+broccoli raw,2,cruciferous
+sweet green peppers raw,2,red_orange_vegetables
+chinese cabbage pak choi cooked,2,cruciferous
+agar,2,other
+watercress,2,other
+beet greens cooked,2,other
+winter squash cooked,2,other
+new zealand spinach raw,2,leafy_greens
+okra,2,other
+yautia tannier,2,other
+mustard spinach cooked,2,leafy_greens
+rhubarb cooked,2,other
+beets raw,2,other
+drumstick pods raw,2,other
+baby zucchini,2,other
+onion raw,2,other
+romanesco cooked,2,other
+butternut squash raw,2,dairy
+amaranth leaves,2,other
+turnip greens raw,2,other
+spaghetti squash raw,2,other
+seaweed dry,2,other
+yam cooked,2,starchy_vegetables
+corn dried,2,starchy_vegetables
+cucumber,2,other
+arrowroot,2,other
+cardoon raw,2,other
+bamboo shoots cooked,2,other
+summer squash raw,2,other
+sweet potato raw,2,red_orange_vegetables
+green tomato,2,red_orange_vegetables
+beet greens raw,2,other
+savoy cabbage cooked,2,cruciferous
+witloof chicory,2,other
+turnips cooked,2,other
+dried tomatoes,2,red_orange_vegetables
+radicchio,2,other
+mixed vegetables cooked,2,other
+yellow tomato,2,red_orange_vegetables
+cardoon cooked,2,other
+spinach raw,2,leafy_greens
+kale raw,2,leafy_greens
+drumstick pods cooked,2,other
+kohlrabi raw,2,other
+lentil sprouts,2,legumes
+carrots raw,2,red_orange_vegetables
+red chili peppers,2,red_orange_vegetables
+fennel,2,other
+sweet corn white,2,starchy_vegetables
+celeriac raw,2,other
+hubbard squash raw,2,other
+brussels sprouts cooked,2,cruciferous
+carrots cooked,2,red_orange_vegetables
+lambs quarters raw,2,other
+lotus root cooked,2,other
+split peas raw,0,legumes
+scots kale cooked,2,leafy_greens
+corn cooked,2,starchy_vegetables
+radish raw,2,other
+stinging nettles,2,other
+baby carrots,2,red_orange_vegetables
+sweet yellow peppers,2,red_orange_vegetables
+taro leaves raw,2,other
+corn raw,2,starchy_vegetables
+roselle,2,other
+drumstick leaves raw,2,other
+scallop squash raw,2,other
+chicory roots,2,other
+brussels sprouts raw,2,cruciferous
+kale cooked,2,leafy_greens
+pupusas con frijoles,2,other
+mustard cabbage,2,cruciferous
+gourd raw,2,other
+butternut squash cooked,2,dairy
+burdock root cooked,2,other
+cassava,2,starchy_vegetables
+peas carrots cooked,2,red_orange_vegetables
+romaine lettuce,2,leafy_greens
+yam raw,2,starchy_vegetables
+chowchow pickles,2,other
+prairie turnips raw,2,other
+savoy cabbage raw,2,cruciferous
+celery raw,2,other
+celeriac cooked,2,other
+mustard spinach raw,2,leafy_greens
+zucchini raw,2,other
+okra cooked,2,other
+white icicle radish,2,other
+orange tomato,2,red_orange_vegetables
+pumpkin leaves raw,2,red_orange_vegetables
+spaghetti squash cooked,2,other
+white corn cooked,2,starchy_vegetables
+artichoke cooked,2,other
+avocado,2,other
+string beans wellsley farms,2,legumes
+lambs quarters cooked,2,other
+peas cooked,2,legumes
+beets cooked,2,other
+shallots dried,2,other
+green lettuce,2,leafy_greens
+kohlrabi cooked,2,other
+kanpyo dried,2,other
+prairie turnips boiled,2,other
+broccoli raab cooked,2,cruciferous
+summer squash cooked,2,other
+taro cooked,2,other
+spring onion scallions,2,other
+hubbard squash cooked,2,other
+jalapeno pepper,2,red_orange_vegetables
+new zealand spinach cooked,2,leafy_greens
+sesbania flower raw,2,other
+spirulina dried,2,other
+chinese cabbage pe tsai cooked,2,cruciferous
+zucchini cooked,2,other
+green olives pickled,2,other
+lotus root raw,2,other
+grape leaves,2,fruits
+dill pickled cucumber,2,other
+skunk cabbage,2,cruciferous
+banana pepper,2,red_orange_vegetables
+oriental radish raw,2,other
+purslane cooked,2,other
+rhubarb raw,2,other
+swamp cabbage,2,cruciferous
+mung bean sprouts raw,2,legumes
+onion cooked,2,other
+swiss chard raw,2,other
+peas raw,2,legumes
+cabbage cooked,2,cruciferous
+taro leaves cooked,2,other
+leeks cooked,2,other
+split peas cooked,2,legumes
+sweet corn yellow,2,starchy_vegetables
+asparagus raw,2,other
+collard cooked,2,leafy_greens
+swiss chard cooked,2,other
+nopales cooked,2,other
+tahitian taro cooked,2,other
+chinese cabbage pak choi raw,2,cruciferous
+green chili pepper,2,red_orange_vegetables
+mountain yam raw,2,starchy_vegetables
+parsnips cooked,2,other
+tomato stewed,2,red_orange_vegetables
+sweet green peppers cooked,2,red_orange_vegetables
+white corn raw,2,starchy_vegetables
+rutabaga raw,0,other
+jalapeno peppers canned,2,red_orange_vegetables
+pumpkin canned,2,red_orange_vegetables
+peas onions canned,2,legumes
+sweet mashed potato canned,2,starchy_vegetables
+hominy canned,2,other
+tomato puree canned,2,red_orange_vegetables
+dried tomatoes canned in oil,2,red_orange_vegetables
+mixed vegetables canned,2,other
+straw mushrooms canned,2,other
+capers canned,2,other
+red peppers canned,2,red_orange_vegetables
+carrots canned,2,red_orange_vegetables
+tomatoes in tomato juice canned,2,red_orange_vegetables
+asparagus canned,2,other
+sweet red peppers canned,2,red_orange_vegetables
+onions canned,2,other
+turnip greens canned,2,other
+hearts of palm,2,other
+spinach canned,2,leafy_greens
+sweet potato canned,0,red_orange_vegetables
+corn canned,2,starchy_vegetables
+peas carrots canned,2,red_orange_vegetables
+crookneck squash canned,2,other
+tomatoes canned,2,red_orange_vegetables
+pimento canned,2,other
+sweet green peppers canned,2,red_orange_vegetables
+peas canned,2,legumes
+chili peppers canned,2,red_orange_vegetables
+green peppers canned,2,red_orange_vegetables
+grape leaves canned,2,fruits
+sauerkraut canned,2,other
+beets canned,2,other
+stewed tomatoes canned,2,red_orange_vegetables
+tomato paste canned,0,red_orange_vegetables
+bacon ranch salad mcdonalds,2,other
+caesar salad with grilled chicken mcdonalds,2,meat_poultry_seafood
+caesar salad mcdonalds,2,other
+vegetable salad,2,other
+vegetable salad with chicken,2,meat_poultry_seafood
+potato salad,2,starchy_vegetables
+taco salad taco bell,0,other
+iceberg lettuce,2,leafy_greens
+cornsalad,2,starchy_vegetables
+potato salad with egg,2,starchy_vegetables
+side salad mcdonalds,2,other
+caesar salad with crispy chicken mcdonalds,2,meat_poultry_seafood
+grape apple salad with walnuts,2,fruits
+vegetable salad with cheese egg,2,dairy
+celtuce,2,other
+arugula,2,leafy_greens
+vegetable salad with shrimp,2,other
+coleslaw,2,other
+shiitake mushrooms cooked,2,other
+shiitake mushrooms raw,2,other
+crimini mushrooms,2,other
+mushrooms raw,2,other
+portabella mushrooms grilled,2,other
+maitake mushrooms,2,other
+shiitake mushrooms dried,2,other
+chanterelle mushrooms,2,other
+cloud ear fungus dried,2,other
+mushrooms cooked,2,other
+pepeao dried,2,legumes
+truffles,2,other
+jews ear,2,other
+enoki mushrooms,2,other
+morel mushrooms,2,other
+portabella mushrooms raw,2,other
+oyster mushroom,2,other

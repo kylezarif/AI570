@@ -1,0 +1,1 @@
+best_k=3 silhouette=0.6801\ntop_k_by_silhouette=k=3 (0.6801), k=4 (0.6616), k=5 (0.6468)\nmacro_pattern_corr_kmeans_vs_agglomerative=0.9981\nnote=Both KMeans and Agglomerative produce similar macro-patterns when the correlation is high.\ninterpretation=Use Nutrition Density in cluster_summary.csv for interpreting clusters.
